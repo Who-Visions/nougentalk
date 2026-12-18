@@ -70,3 +70,14 @@ audience whose Persona carries a non-empty `contract`.
 - Resolution semantics are the library's, unchanged: markets decide what the
   product is, audiences decide channel/message/creative, the member only
   validates. Parity with the library is proven by `muse/test_skill_parity.py`.
+
+## Vocab translator (Dave Dec 18 15:38 EST, Coding Gopher xQc / Lauren Tan unlock)
+xQc's unlock was vocabulary: learn the words developers use, or build a
+translator mumbo-jumbo -> technical terms. Native: `glossary.json` +
+`translate.py` (deterministic, longest-match, unknown=passthrough labeled).
+Domains: editing / gta / fleet / dictation_noise. Dave speaks plain intent;
+lane translates to spec terms before building, never asks Dave to learn
+our words, never corrects his transcript back to him. New Dave phrase with
+a settled meaning gets a glossary entry same turn.
+Proof Dec 18: "caption need to be under her seam" -> seam_y caption band;
+"kendrick shard everything jason" -> Kenji + dual-deposit UNK + JSON.
